@@ -3,21 +3,21 @@
     <img src="https://i.postimg.cc/R0Jfqnz5/Norbert.png" alt="Norberto Salazar Banner" width="100%" />
   </a>
 
-  <h1>Hey there! I'm Norberto Salazar 👋</h1>
-  <p><strong>Fullstack Developer | Systems Engineering Student | Building with AI</strong></p>
+  <h2>Hey there! I'm Norberto Salazar 👋</h2>
+  <p>Fullstack Developer | Systems Engineering Student | Building with AI</p>
 
   <p>
     <a href="https://www.linkedin.com/in/norbert-salazar/">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+      <img src="https://img.shields.io/badge/LinkedIn-f6f8fa?style=flat&logo=linkedin&logoColor=0A66C2&labelColor=f6f8fa" alt="LinkedIn" />
     </a>
     <a href="mailto:salazarbritonorberto@gmail.com">
-      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+      <img src="https://img.shields.io/badge/Email-f6f8fa?style=flat&logo=gmail&logoColor=EA4335&labelColor=f6f8fa" alt="Email" />
     </a>
     <a href="https://x.com/NORBERTOSA68438">
-      <img src="https://img.shields.io/badge/X-@NORBERTOSA68438-000000?style=for-the-badge&logo=x&logoColor=white" />
+      <img src="https://img.shields.io/badge/X-f6f8fa?style=flat&logo=x&logoColor=111111&labelColor=f6f8fa" alt="X" />
     </a>
     <a href="https://drive.google.com/file/d/11V1CY3oEZe6Jl4v5-cHtvyF5vteeeYKy/view?usp=sharing">
-      <img src="https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" />
+      <img src="https://img.shields.io/badge/Resume-f6f8fa?style=flat&logo=googledrive&logoColor=4285F4&labelColor=f6f8fa" alt="Resume" />
     </a>
   </p>
 </div>
@@ -26,9 +26,9 @@
 
 ### 👨🏻‍💻 About Me
 
-<img align="right" width="260" alt="Night Coding" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" />
+<img align="right" width="240" alt="Night Coding" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" />
 
-- 🎓 Technologist in **Information Systems Analysis and Development** and currently a **Systems Engineering** student based in **Manizales, Colombia**.
+- 🎓 Technologist in **Information Systems Analysis and Development** and **Systems Engineering** student based in **Manizales, Colombia**.
 - 💻 Passionate about **Fullstack Development**, building clean, efficient, and scalable web & mobile solutions.
 - 🤖 Actively exploring and building projects integrated with **Artificial Intelligence** and modern automation workflows.
 - 🔐 Interested in **server administration, data analysis, vulnerability assessment, and ethical hacking**.
@@ -41,25 +41,12 @@
 
 ### 🛠 Tech Stack
 
-<div align="center">
-
-**Languages**
-<br/>
-<img src="https://skillicons.dev/icons?i=python,ts,js,php,html,css" />
-
-**Frontend & Mobile**
-<br/>
-<img src="https://skillicons.dev/icons?i=react,next,vue,angular,tailwind,bootstrap,sass" />
-
-**Backend & Databases**
-<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,nest,express,laravel,graphql,postgres,mysql,mongodb,sqlite,firebase" />
-
-**DevOps, Cloud & Tools**
-<br/>
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,linux,git,github,gitlab,postman,vscode,figma" />
-
-</div>
+| Category | Stack |
+| :--- | :--- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=python,ts,js,php,html,css&perline=6" /> |
+| **Frontend & Mobile** | <img src="https://skillicons.dev/icons?i=react,next,vue,angular,tailwind,bootstrap,sass&perline=7" /> |
+| **Backend & Databases** | <img src="https://skillicons.dev/icons?i=nodejs,nest,express,laravel,graphql,postgres,mysql,mongodb,sqlite,firebase&perline=10" /> |
+| **DevOps, Cloud & Tools** | <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,linux,git,github,gitlab,postman,vscode,figma&perline=10" /> |
 
 ---
 
@@ -73,9 +60,10 @@
 ---
 
 ### 🚀 Highlighted Focus
+
 - **Fullstack Apps:** Scalable architectures with TypeScript, React, Next.js, NestJS, and Laravel.
 - **AI-Powered Solutions:** Integrating AI tools and workflows to solve real-world problems faster and smarter.
-- **Continuous Learning:** Always refining code quality, clean architecture, and security practices.
+- **Security & Ops Mindset:** Linux hardening, containerization, API hygiene, and continuous verification.
 
 <p align="center">
   <i>“Lover of clean code and continuous learning.”</i>
